@@ -1,4 +1,5 @@
 # Entrega
+- [x] Atualizar a marca para Bem Estar no aplicativo, código Flutter e protótipo de baixa fidelidade.
 - [x] Criar protótipo navegável de saúde com três telas e adaptação para celular.
 - [x] Integrar clima, feriados e consulta de CEP com estados de erro.
 - [x] Validar navegação, interações e telas no celular.

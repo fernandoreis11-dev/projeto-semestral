@@ -8,12 +8,12 @@ import { findAddress } from "@/lib/health-api";
 export const Route = createFileRoute("/explorar")({
   head: () => ({
     meta: [
-      { title: "Explorar — Cuida" },
+      { title: "Explorar — Bem Estar" },
       {
         name: "description",
         content: "Consulte um endereço pelo CEP e encontre contatos de emergência.",
       },
-      { property: "og:title", content: "Explorar — Cuida" },
+      { property: "og:title", content: "Explorar — Bem Estar" },
       {
         property: "og:description",
         content: "Endereços e contatos úteis para apoiar seus cuidados.",
@@ -129,7 +129,7 @@ function Explore() {
           <div className="mt-7 border-t pt-5">
             <h3 className="text-sm font-medium">Informação com responsabilidade</h3>
             <p className="subtitle">
-              O Cuida apoia sua organização pessoal. Não oferece diagnóstico nem substitui a
+              O Bem Estar apoia sua organização pessoal. Não oferece diagnóstico nem substitui a
               orientação de profissionais de saúde.
             </p>
           </div>

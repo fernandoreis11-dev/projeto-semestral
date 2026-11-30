@@ -23,12 +23,12 @@ const navItems = [
 ];
 export function Brand({ mobile = false }: { mobile?: boolean }) {
   return (
-    <Link to="/" aria-label="Cuida início" className={`brand ${mobile ? "mobile-brand" : ""}`}>
+    <Link to="/" aria-label="Bem Estar início" className={`brand ${mobile ? "mobile-brand" : ""}`}>
       <span className="brand-symbol">
         <Plus />
       </span>
       <span>
-        cuida<span className="brand-dot">.</span>
+        Bem Estar<span className="brand-dot">.</span>
       </span>
     </Link>
   );
@@ -89,7 +89,7 @@ function ShellContent({ children }: { children: ReactNode }) {
             <House />
             <span>Meu espaço</span>
             <ChevronRight />
-            <strong>{current?.label ?? "Cuida"}</strong>
+            <strong>{current?.label ?? "Bem Estar"}</strong>
           </div>
           <div className="topbar-right">
             <span className="topbar-date">

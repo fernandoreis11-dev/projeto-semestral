@@ -96,7 +96,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  font-size: 33px;
+  font-size: 25px;
   font-weight: 750;
 }
 .brand-symbol {
@@ -936,7 +936,7 @@ h1 {
   }
   .mobile-brand {
     display: flex;
-    font-size: 26px;
+    font-size: 23px;
   }
   .mobile-brand .brand-symbol {
     width: 29px;

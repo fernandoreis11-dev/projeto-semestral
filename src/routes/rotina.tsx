@@ -9,12 +9,12 @@ import { holidayOptions } from "@/lib/health-api";
 export const Route = createFileRoute("/rotina")({
   head: () => ({
     meta: [
-      { title: "Minha rotina — Cuida" },
+      { title: "Minha rotina — Bem Estar" },
       {
         name: "description",
         content: "Organize os cuidados diários e consulte feriados para planejar sua saúde.",
       },
-      { property: "og:title", content: "Minha rotina — Cuida" },
+      { property: "og:title", content: "Minha rotina — Bem Estar" },
       {
         property: "og:description",
         content: "Cuidados diários e feriados nacionais para uma rotina equilibrada.",

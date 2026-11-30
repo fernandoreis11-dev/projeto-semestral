@@ -82,11 +82,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Cuida — Sua rotina de saúde" },
-      { name: "description", content: "Pequenos cuidados para uma rotina de saúde mais equilibrada." },
-      { name: "author", content: "Cuida" },
-      { property: "og:title", content: "Cuida — Sua rotina de saúde" },
-      { property: "og:description", content: "Pequenos cuidados para uma rotina de saúde mais equilibrada." },
+      { title: "Bem Estar — Sua rotina de saúde" },
+      {
+        name: "description",
+        content: "Pequenos cuidados para uma rotina de saúde mais equilibrada.",
+      },
+      { name: "author", content: "Bem Estar" },
+      { property: "og:title", content: "Bem Estar — Sua rotina de saúde" },
+      {
+        property: "og:description",
+        content: "Pequenos cuidados para uma rotina de saúde mais equilibrada.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -98,7 +104,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -127,7 +136,9 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <AppShell><Outlet /></AppShell>
+      <AppShell>
+        <Outlet />
+      </AppShell>
     </QueryClientProvider>
   );
 }
