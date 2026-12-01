@@ -1,4 +1,5 @@
 # Entrega
+- [ ] Revisar o pacote Flutter, tentar executar análise/testes/compilação e entregar uma versão corrigida com instruções locais.
 - [x] Atualizar a marca para Bem Estar no aplicativo, código Flutter e protótipo de baixa fidelidade.
 - [x] Criar protótipo navegável de saúde com três telas e adaptação para celular.
 - [x] Integrar clima, feriados e consulta de CEP com estados de erro.

@@ -32,4 +32,4 @@ use the editor.
 ## Application structure
 - Keep shared navigation and in-memory prototype care state in `src/components/cuida`; mount the provider above route content so navigation preserves the current session.
 - Fetch public, keyless APIs directly through the shared health API module; show source-specific loading and failure states, and never imply example health records are persisted or clinically validated.
-- Keep the runnable preview in TanStack Start; deliver any requested Flutter reference source separately because this environment cannot execute or validate Flutter.
+- Keep the runnable preview in TanStack Start; stage, validate and package requested Flutter source separately under `/tmp` so native tooling never replaces the web application.
